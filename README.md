@@ -81,6 +81,7 @@ Orders store **product snapshots** to ensure historical accuracy even if product
 
 # 📁 Project Structure
 
+```text:
 ecommerce_project/
 │
 ├── manage.py
@@ -118,7 +119,7 @@ ecommerce_project/
 │ ├── vendor/
 │ └── cart/
 └── orders/
-
+```
 
 ---
 
